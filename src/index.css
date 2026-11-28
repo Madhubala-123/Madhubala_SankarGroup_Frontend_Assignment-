@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F8F7F2;
+    color: #18231D;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural grid for light ivory surfaces */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(18, 55, 42, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 55, 42, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Subtle architectural grid for dark forest green sections */
+.bg-editorial-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(212, 244, 120, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 244, 120, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Fine SVG paper grain texture (lightweight inline data URI) */
+.bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
